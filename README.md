@@ -1,16 +1,23 @@
-## Hi there 👋
 
-<!--
-**subalakshmi20/Subalakshmi20** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Suba! 👋
 
-Here are some ideas to get you started:
+### Electronics and Communication Engineering Student
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm an aspiring Embedded Systems Engineer passionate about hardware development, microcontrollers and IoT.
+
+### 🔧 Technical Interests
+- Embedded C
+- Arduino
+- ESP32
+- Microcontrollers
+- IoT
+- PWM and UART Communication
+
+### 🚀 Projects
+- IoT Based Soil Nutrient Analyzer
+
+### 🎯 Career Goal
+To become a skilled Embedded Systems Engineer through hands-on learning and practical projects.
+
+### 📫 Connect With Me
+- GitHub: https://github.com/subalakshmi20
